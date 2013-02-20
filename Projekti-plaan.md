@@ -9,25 +9,25 @@
 * [Navigatsioon](https://github.com/Veerand/veebirak/issues/6) 
 * [Stiilid/CSS](https://github.com/Veerand/veebirak/issues/7) 
 * [Rakenduse "seadistamine" (töötab erinevate ekraaniresolutsioonidega)](https://github.com/Veerand/veebirak/issues/8) 
-* Rakenduse statistikakuvadel on printerile optimeeritud vaade 
-* Test keskkonna seadistamine 
+* [Rakenduse statistikakuvadel on printerile optimeeritud vaade](https://github.com/Veerand/veebirak/issues/9) 
+* [Test keskkonna seadistamine](https://github.com/Veerand/veebirak/issues/10) 
 
 # [_**3.etapp**_](https://courses.cs.ut.ee/2013/vl/Main/Etapp3) 
-* Valideerimine 
-* Operatsiooni progress  
-* Sorteerimine 
-* AJAXi päringud  
+* [Valideerimine](https://github.com/Veerand/veebirak/issues/11) 
+* [Operatsiooni progress](https://github.com/Veerand/veebirak/issues/12)  
+* [Sorteerimine](https://github.com/Veerand/veebirak/issues/13) 
+* [AJAXi päringud](https://github.com/Veerand/veebirak/issues/14)  
 
 # [_**4.etapp**_](https://courses.cs.ut.ee/2013/vl/Main/Etapp4) 
-* Realiseerida rakenduse serveris kliendi päringuid teenindav funktsionaalsus 
-* Kõik rakenduse tuvastamata isikule kasutatavad kuvad ja otsingutulemused peavad toetama järjehoidjana kasutatavaid URLe 
-* Luua võimalus andmete säilitamiseks ja pärimiseks andmebaasis 
+* [Realiseerida rakenduse serveris kliendi päringuid teenindav funktsionaalsus](https://github.com/Veerand/veebirak/issues/15) 
+* [Kõik rakenduse tuvastamata isikule kasutatavad kuvad ja otsingutulemused peavad toetama järjehoidjana kasutatavaid URLe](https://github.com/Veerand/veebirak/issues/16) 
+* [Luua võimalus andmete säilitamiseks ja pärimiseks andmebaasis](https://github.com/Veerand/veebirak/issues/17) 
  
 # [_**5.etapp**_](https://courses.cs.ut.ee/2013/vl/Main/Etapp5) 
 Eesmärgid: täiendada loodud rakendust 
-* Andmete surumine serverist klienti 
-* Statistikakuvade töö võrguühenduse puudumisel 
-* Autentimiskanali lisamine 
+* [Andmete surumine serverist klienti](https://github.com/Veerand/veebirak/issues/18) 
+* [Statistikakuvade töö võrguühenduse puudumisel](https://github.com/Veerand/veebirak/issues/19) 
+* [Autentimiskanali lisamine](https://github.com/Veerand/veebirak/issues/20) 
  
 # [_**6.etapp**_](https://courses.cs.ut.ee/2013/vl/Main/Etapp6) 
 Eesmärgid: rakenduse integratsioon kaardikomponendiga ja funktsionaalsuse automaatne verifitseerimine  
