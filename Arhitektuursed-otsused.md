@@ -1,3 +1,3 @@
-* _**Server-side keel:**_ Java
-* _**Teskkeskkond:**_ jelastic
-* _**Infrastruktuur, mis on plaanis lisaks kohustuslikule kasutada:**_ Tomcat, jQuery
+* _Server-side keel:_ Java
+* _Tetkeskkond:_ jelastic
+* _Infrastruktuur, mis on plaanis lisaks kohustuslikule kasutada:_ Tomcat, jQuery
