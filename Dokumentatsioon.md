@@ -1,0 +1,3 @@
+* **Prototüüp**
+* **Arhitektuursed otsused**
+* **Projektiplaan**
