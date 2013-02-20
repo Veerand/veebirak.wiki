@@ -1,14 +1,14 @@
 [_**1.etapp**_](https://courses.cs.ut.ee/2013/vl/Main/Etapp1) 
 * [Prototüüpimine (pidoco)](https://github.com/Veerand/veebirak/issues/1)   
-* Versioonihalduse seadistamine (github)   
-* Dokumentatsioon (Arhitektuursed otsused)   
-* Projektiplaani koostamine   
+* [Versioonihalduse seadistamine (github)](https://github.com/Veerand/veebirak/issues/2)   
+* [Dokumentatsioon (Arhitektuursed otsused)](https://github.com/Veerand/veebirak/issues/3)   
+* [Projektiplaani koostamine](https://github.com/Veerand/veebirak/issues/4)   
 
 [_**2.etapp**_](https://courses.cs.ut.ee/2013/vl/Main/Etapp2)  
-* HTML5/Canvas 
-* Navigatsioon 
-* Stiilid/CSS 
-* Rakenduse "seadistamine" (töötab erinevate ekraaniresolutsioonidega) 
+* [HTML5/Canvas](https://github.com/Veerand/veebirak/issues/5) 
+* [Navigatsioon](https://github.com/Veerand/veebirak/issues/6) 
+* [Stiilid/CSS](https://github.com/Veerand/veebirak/issues/7) 
+* [Rakenduse "seadistamine" (töötab erinevate ekraaniresolutsioonidega)](https://github.com/Veerand/veebirak/issues/8) 
 * Rakenduse statistikakuvadel on printerile optimeeritud vaade 
 * Test keskkonna seadistamine 
 
