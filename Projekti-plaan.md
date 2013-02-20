@@ -30,10 +30,10 @@ Eesmärgid: täiendada loodud rakendust
 * [Autentimiskanali lisamine](https://github.com/Veerand/veebirak/issues/20) 
  
 # [_**6.etapp**_](https://courses.cs.ut.ee/2013/vl/Main/Etapp6) 
-Eesmärgid: rakenduse integratsioon kaardikomponendiga ja funktsionaalsuse automaatne verifitseerimine  
+Eesmärgid: [rakenduse integratsioon kaardikomponendiga ja funktsionaalsuse automaatne verifitseerimine](https://github.com/Veerand/veebirak/issues/21)  
 
 # [_**7.etapp**_](https://courses.cs.ut.ee/2013/vl/Main/Etapp7)  
 Eesmärgid: verifitseerida rakenduse vastavust mittefunktsionaalsetele nõuetele   
-* Vastavus W3C standarditele 
-* Lehtede laadimiskiiruse optimeerimine vastavalt Google PageSpeed soovitustele  
-* Lahenduse jõudlusnõuete mõõtmine koormust genereerivate skriptide all  
+* [Vastavus W3C standarditele](https://github.com/Veerand/veebirak/issues/22) 
+* [Lehtede laadimiskiiruse optimeerimine vastavalt Google PageSpeed soovitustele](https://github.com/Veerand/veebirak/issues/23)  
+* [Lahenduse jõudlusnõuete mõõtmine koormust genereerivate skriptide all](24)  
