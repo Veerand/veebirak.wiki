@@ -1,5 +1,4 @@
-# Dokumentatsioon
-***
+# **Dokumentatsioon**
 
 * **Prototüüp**
 * **Arhitektuursed otsused**
