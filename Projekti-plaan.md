@@ -1,5 +1,5 @@
 [_**1.etapp**_](https://courses.cs.ut.ee/2013/vl/Main/Etapp1) 
-* Prototüüpimine (pidoco)   
+* [Prototüüpimine (pidoco)](https://github.com/Veerand/veebirak/issues/1)   
 * Versioonihalduse seadistamine (github)   
 * Dokumentatsioon (Arhitektuursed otsused)   
 * Projektiplaani koostamine   
