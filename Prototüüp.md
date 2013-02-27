@@ -1,1 +1,0 @@
-[**_Prototüübi veebileht_**](https://pidoco.com/rabbit/api/prototypes/84616/pages/page4502.xhtml?mode=plain&api_key=CqMZYUNyvcCg0wjGY6bQMObmxzeXVeRuSCIxgmAe)
